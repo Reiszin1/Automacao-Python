@@ -1,0 +1,20 @@
+# ambientes virtuais
+.venv/
+*/.venv/
+venv/
+*/venv/
+
+# artefatos Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+*.log
+
+# Jupyter (se usar)
+.ipynb_checkpoints/
+
+# SO
+.DS_Store
+Thumbs.db
